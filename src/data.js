@@ -128,7 +128,7 @@ export const listProyek = [
   {
     id: 1,
     image: Proyek1,
-    title: "Learning Management System Berbasis Laravel dan Android.",
+    title: "A Laravel and Android Based Learning Management System.",
     subtitle: "An online learning system that integrates a website...",
     fullDescription:"An online learning system that integrates a website for managing learning materials with an Android app for accessing materials, taking quizzes, and viewing assessment results digitally.",
     borderColor: "#3B82F6",
